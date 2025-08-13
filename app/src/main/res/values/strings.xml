@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ManaJabar Scholar</string>
+    <string name="main_title">ManaJabar Scholar</string>
+    <string name="theme_title">Beasiswa 10 000 Manajer Putra Daerah</string>
+    <string name="main_description">Portal seleksi &amp; tracking penerima beasiswa manajemen</string>
+    <string name="features_list">- Form pendaftaran
+- Verifikasi NIK &amp; IPK
+- Tracking kontrak kerja balik</string>
+    <string name="main_card_registration_title">Portal Seleksi</string>
+    <string name="main_card_registration_desc">- Form pendaftaran\n- Verifikasi NIK &amp; IPK</string>
+    <string name="main_card_tracking_title">Tracking Kontrak Kerja Balik</string>
+    <string name="main_card_tracking_desc">Pantau status kontrak pasca beasiswa</string>
+    <string name="menu_registration">Form Pendaftaran</string>
+    <string name="menu_tracking">Tracking Kontrak</string>
+    <string name="menu_applicants">Daftar Pendaftar</string>
+	<string name="menu_about">Tentang Aplikasi</string>
+</resources>

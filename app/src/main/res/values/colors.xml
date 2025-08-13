@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<color name="black">#FF000000</color>
+	<color name="white">#FFFFFFFF</color>
+	<!-- ManaJabar palette -->
+	<color name="mj_primary">#1E88E5</color>
+	<color name="mj_primaryDark">#1565C0</color>
+	<color name="mj_secondary">#43A047</color>
+	<color name="mj_accent">#FDD835</color>
+	<color name="mj_bg">#F7FAFF</color>
+	<color name="mj_surface">#FFFFFF</color>
+	<color name="mj_onPrimary">#FFFFFF</color>
+	<color name="mj_onSecondary">#FFFFFF</color>
+	<color name="mj_onSurface">#1B1B1B</color>
+</resources>

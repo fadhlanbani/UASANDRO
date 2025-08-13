@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mj_bg"
+    tools:context=".tracking.ContractFormActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_gradient"
+            android:titleTextColor="@color/mj_onPrimary"
+            android:title="Form Kontrak" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_margin="16dp"
+            android:background="@drawable/bg_card">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputNik"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="NIK">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPickApplicant"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pilih dari pendaftar"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/mj_primary"
+                android:textColor="@color/mj_onPrimary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputNim"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="NIM">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerifyNim"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Verifikasi NIM (PDDikti)"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/mj_secondary"
+                android:textColor="@color/mj_onSecondary" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputInstitution"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Instansi">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputStartDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tanggal Mulai (dd/MM/yyyy)">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/inputEndDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tanggal Akhir (dd/MM/yyyy)">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Simpan"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/mj_primary"
+                android:textColor="@color/mj_onPrimary" />
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>
+
+

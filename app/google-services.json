@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176199792790",
+    "project_id": "uasandro-57659",
+    "storage_bucket": "uasandro-57659.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176199792790:android:38569fc69c14ff9702eab7",
+        "android_client_info": {
+          "package_name": "edu.fadhlan.uasandro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9hTdCQI1x3S0MDTC7tcGtw2byYJVm49M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.UASANDRO" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/mj_primary</item>
+        <item name="colorOnPrimary">@color/mj_onPrimary</item>
+        <item name="colorSecondary">@color/mj_secondary</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/mj_primaryDark</item>
+        <item name="android:navigationBarColor" tools:targetApi="o_mr1">@color/mj_primaryDark</item>
+        <item name="android:windowBackground">@color/mj_bg</item>
+    </style>
+
+    <style name="Theme.UASANDRO" parent="Base.Theme.UASANDRO" />
+
+	<!-- Android 12+ splash screen theme -->
+	<style name="Theme.UASANDRO.Splash" parent="Theme.SplashScreen">
+		<item name="windowSplashScreenBackground">@color/mj_primary</item>
+		<item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+		<item name="postSplashScreenTheme">@style/Theme.UASANDRO</item>
+	</style>
+</resources>
